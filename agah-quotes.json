@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "source": "Agah",
+  "unit": "IRR",
+  "updatedAt": "2026-12-25T23:49:34.482348+00:00",
+  "quotes": {
+    "فزر": {
+      "symbol": "فزر",
+      "isin": "IRO3PZAZ0001",
+      "last": 309800.0,
+      "close": 302800.0,
+      "last_change_pct": 2.312,
+      "market": "فرابورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "سیمین": {
+      "symbol": "سیمین",
+      "isin": "IRO7KSIM0001",
+      "last": 6640.0,
+      "close": 6640.0,
+      "last_change_pct": 0.0,
+      "market": "پایه فرابورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "کاوان": {
+      "symbol": "کاوان",
+      "isin": "IRO1KVAN0001",
+      "last": 59520.0,
+      "close": 63130.0,
+      "last_change_pct": -5.718,
+      "market": "بورس",
+      "status": "ممنوع-متوقف",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "آب": {
+      "symbol": "آب",
+      "isin": "IRO3AWRZ0001",
+      "last": 12330.0,
+      "close": 13070.0,
+      "last_change_pct": -5.662,
+      "market": "فرابورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "فولاد": {
+      "symbol": "فولاد",
+      "isin": "IRO1FOLD0001",
+      "last": 5950.0,
+      "close": 5860.0,
+      "last_change_pct": 1.536,
+      "market": "بورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "فملی": {
+      "symbol": "فملی",
+      "isin": "IRO1MSMI0001",
+      "last": 30200.0,
+      "close": 29830.0,
+      "last_change_pct": 1.24,
+      "market": "بورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
+    "شستا": {
+      "symbol": "شستا",
+      "isin": "IRO1TAMN0001",
+      "last": 4640.0,
+      "close": 4590.0,
+      "last_change_pct": 1.089,
+      "market": "بورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    }
+  },
+  "errors": {}
+}
