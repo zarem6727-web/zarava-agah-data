@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2026-12-26T09:00:11.812587+00:00",
+  "updatedAt": "2026-12-26T22:04:00.455496+00:00",
   "quotes": {
     "فزر": {
       "symbol": "فزر",
@@ -51,9 +51,9 @@
     "فولاد": {
       "symbol": "فولاد",
       "isin": "IRO1FOLD0001",
-      "last": 6130.0,
+      "last": 6140.0,
       "close": 6130.0,
-      "last_change_pct": 4.608,
+      "last_change_pct": 4.778,
       "market": "بورس",
       "status": "مجاز",
       "source": "Agah",
@@ -73,9 +73,9 @@
     "شستا": {
       "symbol": "شستا",
       "isin": "IRO1TAMN0001",
-      "last": 4740.0,
+      "last": 4750.0,
       "close": 4780.0,
-      "last_change_pct": 3.268,
+      "last_change_pct": 3.486,
       "market": "بورس",
       "status": "مجاز",
       "source": "Agah",
