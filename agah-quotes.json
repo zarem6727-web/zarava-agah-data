@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2026-12-27T09:04:03.183827+00:00",
+  "updatedAt": "2026-12-27T09:43:48.806768+00:00",
   "quotes": {
     "فزر": {
       "symbol": "فزر",
@@ -62,9 +62,9 @@
     "فملی": {
       "symbol": "فملی",
       "isin": "IRO1MSMI0001",
-      "last": 31650.0,
-      "close": 32400.0,
-      "last_change_pct": 1.345,
+      "last": 31630.0,
+      "close": 32350.0,
+      "last_change_pct": 1.281,
       "market": "بورس",
       "status": "مجاز",
       "source": "Agah",
