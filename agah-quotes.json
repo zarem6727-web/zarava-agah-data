@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2027-01-02T06:21:11.071057+00:00",
+  "updatedAt": "2027-01-02T07:29:59.483504+00:00",
   "quotes": {
     "فزر": {
       "symbol": "فزر",
@@ -30,7 +30,7 @@
       "symbol": "کاوان",
       "isin": "IRO1KVAN0001",
       "last": 84560.0,
-      "close": 80210.0,
+      "close": 80490.0,
       "last_change_pct": 4.991,
       "market": "بورس",
       "status": "مجاز",
