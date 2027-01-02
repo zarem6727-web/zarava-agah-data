@@ -2,7 +2,7 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2027-01-02T18:32:56.153472+00:00",
+  "updatedAt": "2027-01-02T19:20:58.505067+00:00",
   "quotes": {
     "فزر": {
       "symbol": "فزر",
@@ -37,17 +37,6 @@
       "source": "Agah",
       "unit": "IRR"
     },
-    "آب": {
-      "symbol": "آب",
-      "isin": "IRO3AWRZ0001",
-      "last": 12210.0,
-      "close": 12210.0,
-      "last_change_pct": -4.981,
-      "market": "فرابورس",
-      "status": "مجاز",
-      "source": "Agah",
-      "unit": "IRR"
-    },
     "فولاد": {
       "symbol": "فولاد",
       "isin": "IRO1FOLD0001",
@@ -69,18 +58,10 @@
       "status": "ممنوع-متوقف",
       "source": "Agah",
       "unit": "IRR"
-    },
-    "شستا": {
-      "symbol": "شستا",
-      "isin": "IRO1TAMN0001",
-      "last": 4950.0,
-      "close": 4950.0,
-      "last_change_pct": -4.99,
-      "market": "بورس",
-      "status": "مجاز",
-      "source": "Agah",
-      "unit": "IRR"
     }
   },
-  "errors": {}
+  "errors": {
+    "آب": "پاسخ قابل‌خواندن نبود",
+    "شستا": "پاسخ قابل‌خواندن نبود"
+  }
 }
