@@ -2,8 +2,19 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2027-01-02T17:20:37.292807+00:00",
+  "updatedAt": "2027-01-02T17:56:33.182057+00:00",
   "quotes": {
+    "فزر": {
+      "symbol": "فزر",
+      "isin": "IRO3PZAZ0001",
+      "last": 336500.0,
+      "close": 336500.0,
+      "last_change_pct": -4.997,
+      "market": "فرابورس",
+      "status": "مجاز",
+      "source": "Agah",
+      "unit": "IRR"
+    },
     "سیمین": {
       "symbol": "سیمین",
       "isin": "IRO7KSIM0001",
@@ -71,7 +82,5 @@
       "unit": "IRR"
     }
   },
-  "errors": {
-    "فزر": "پاسخ قابل‌خواندن نبود"
-  }
+  "errors": {}
 }
