@@ -2,19 +2,8 @@
   "ok": true,
   "source": "Agah",
   "unit": "IRR",
-  "updatedAt": "2027-01-02T11:30:33.055727+00:00",
+  "updatedAt": "2027-01-02T12:08:27.715633+00:00",
   "quotes": {
-    "فزر": {
-      "symbol": "فزر",
-      "isin": "IRO3PZAZ0001",
-      "last": 336500.0,
-      "close": 336500.0,
-      "last_change_pct": -4.997,
-      "market": "فرابورس",
-      "status": "مجاز",
-      "source": "Agah",
-      "unit": "IRR"
-    },
     "سیمین": {
       "symbol": "سیمین",
       "isin": "IRO7KSIM0001",
@@ -33,17 +22,6 @@
       "close": 81350.0,
       "last_change_pct": 4.991,
       "market": "بورس",
-      "status": "مجاز",
-      "source": "Agah",
-      "unit": "IRR"
-    },
-    "آب": {
-      "symbol": "آب",
-      "isin": "IRO3AWRZ0001",
-      "last": 12210.0,
-      "close": 12210.0,
-      "last_change_pct": -4.981,
-      "market": "فرابورس",
       "status": "مجاز",
       "source": "Agah",
       "unit": "IRR"
@@ -82,5 +60,8 @@
       "unit": "IRR"
     }
   },
-  "errors": {}
+  "errors": {
+    "فزر": "پاسخ قابل‌خواندن نبود",
+    "آب": "پاسخ قابل‌خواندن نبود"
+  }
 }
